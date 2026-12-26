@@ -1,0 +1,32 @@
+{"q": "money deducted two times for one subscription", "relevant": ["B02"], "kind": "paraphrase", "answer": "cancel the one you don't want"}
+{"q": "how do I stop paying for Snapnest", "relevant": ["B05"], "kind": "paraphrase", "answer": "choose Cancel plan"}
+{"q": "does it reduce the quality of my pictures", "relevant": ["O02"], "kind": "paraphrase", "answer": "We never compress them"}
+{"q": "I bought it yesterday and don't like it, can I have my money back", "relevant": ["B03"], "kind": "paraphrase", "answer": "you can get a full refund if you ask within 7 days"}
+{"q": "when will the returned money show up in my bank", "relevant": ["B03", "B02"], "kind": "paraphrase", "answer": "5–7 working days"}
+{"q": "the app closes by itself during backup", "relevant": ["T02"], "kind": "paraphrase", "answer": "Install the latest version"}
+{"q": "my pictures are not going to the cloud, it just says waiting", "relevant": ["T01"], "kind": "paraphrase", "answer": "Use mobile data"}
+{"q": "I erased some pictures by mistake", "relevant": ["T08"], "kind": "paraphrase", "answer": "tap Restore"}
+{"q": "I switched from Samsung to iPhone, how do I see my old pictures", "relevant": ["T06"], "kind": "paraphrase", "answer": "sign in with the same email or phone number"}
+{"q": "phone memory is full, can you remove what is already saved", "relevant": ["T07"], "kind": "paraphrase", "answer": "Open Settings → Free up space"}
+{"q": "can your employees look at my private pictures", "relevant": ["O02"], "kind": "paraphrase", "answer": "Our staff can't open your photos"}
+{"q": "somebody else is logged in to my account", "relevant": ["A05"], "kind": "paraphrase", "answer": "Sign out everywhere, change your password"}
+{"q": "a man phoned and wanted my OTP", "relevant": ["O01"], "kind": "paraphrase", "answer": "we never ask for an OTP"}
+{"q": "is it cheaper for college kids", "relevant": ["B08"], "kind": "paraphrase", "answer": "Students get 50% off"}
+{"q": "How do I change my email address?", "relevant": ["A01"], "kind": "simple", "answer": "Open Settings → Profile → Email"}
+{"q": "I forgot my password", "relevant": ["A02"], "kind": "simple", "answer": "tap Forgot password"}
+{"q": "Do you have an office in Pune?", "relevant": ["O01"], "kind": "simple", "answer": "Our only office is in Bengaluru"}
+{"q": "how much does the Plus plan cost", "relevant": ["B01"], "kind": "simple", "answer": "₹149 a month"}
+{"q": "permanently close my account and erase everything", "relevant": ["A04"], "kind": "simple", "answer": "Settings → Profile → Delete account"}
+{"q": "how to invite my family members", "relevant": ["O03"], "kind": "simple", "answer": "Settings → Family → Invite"}
+{"q": "backup is eating my battery", "relevant": ["T03"], "kind": "simple", "answer": "Only while charging"}
+{"q": "turn off face recognition", "relevant": ["T09"], "kind": "simple", "answer": "all face groups are deleted within 24 hours"}
+{"q": "I want to buy a plan as a birthday present", "relevant": ["B09"], "kind": "simple", "answer": "snapnest.in/gift"}
+{"q": "login code SMS is not coming", "relevant": ["A03"], "kind": "simple", "answer": "tap Send again"}
+{"q": "SN-2210", "relevant": ["B04", "T04"], "kind": "exact_code", "answer": "Autopay payment didn't go through"}
+{"q": "SN-2211", "relevant": ["B07", "T04"], "kind": "exact_code", "answer": "your bank declined the card"}
+{"q": "what is SN-3002", "relevant": ["T04"], "kind": "exact_code", "answer": "wait 30 minutes"}
+{"q": "GSTIN on invoice", "relevant": ["B06"], "kind": "keyword", "answer": "enter your company name and GSTIN"}
+{"q": "can I back up RAW files from my Canon", "relevant": ["T05"], "kind": "keyword", "answer": "are backed up on Pro only"}
+{"q": "HEIC won't open on Windows", "relevant": ["T05"], "kind": "keyword", "answer": "choose Download as JPEG"}
+{"q": "do baar paise kat gaye", "relevant": ["B02"], "kind": "hinglish", "answer": "always refunded in full"}
+{"q": "photo upload nahi ho raha", "relevant": ["T01"], "kind": "hinglish", "answer": "Use mobile data"}

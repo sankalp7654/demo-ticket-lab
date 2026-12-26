@@ -1,0 +1,20 @@
+{"id": 1001, "text": "I paid by UPI, it said failed so I paid again, and now both payments are gone from my bank", "resolution": "First payment had timed out. Bank reversed it after 3 days (B02)."}
+{"id": 1002, "text": "bhai mere account se do baar paise kat gaye, plus plan ke liye", "resolution": "Two subscriptions: Play Store + website. Cancelled Play Store one, refunded web charge (B02)."}
+{"id": 1003, "text": "Getting SN-2210 every month, please fix", "resolution": "Mandate had been paused in PhonePe. Customer re-approved new mandate (B04)."}
+{"id": 1004, "text": "Took the yearly plan in April, want to leave now, how much will I get back?", "resolution": "Explained unused full months, raised refund request (B03)."}
+{"id": 1005, "text": "refund abhi tak nahi aaya, kitne din lagenge?", "resolution": "Refund approved 2 days ago. Told customer 5-7 working days (B03)."}
+{"id": 1006, "text": "I removed the app from my Android but I am still being billed", "resolution": "Uninstalling doesn't cancel. Customer cancelled in Google Play (B05)."}
+{"id": 1007, "text": "subscription band karna hai, kaise karu?", "resolution": "Bought on website. Sent steps to cancel in Settings > Plan (B05)."}
+{"id": 1008, "text": "My accountant needs a bill with our company GST number on it", "resolution": "Added GSTIN to billing details for future invoices (B06)."}
+{"id": 1009, "text": "HDFC debit card not accepted, tried three times", "resolution": "Online transactions were switched off in the bank app (B07)."}
+{"id": 1010, "text": "photos upload nahi ho rahe, kab se waiting dikha raha hai", "resolution": "Redmi phone. Battery set to Unrestricted and Autostart turned on, backup resumed (T01)."}
+{"id": 1011, "text": "The app shuts down each time it reaches the same wedding picture", "resolution": "Damaged file. Customer skipped it from Last attempted (T02)."}
+{"id": 1012, "text": "app baar baar band ho jata hai backup ke time", "resolution": "Old version. Updated to 5.2, no more crashes (T02)."}
+{"id": 1013, "text": "My Nikon NEF pictures are not getting backed up", "resolution": "RAW needs Pro. Customer upgraded (T05)."}
+{"id": 1014, "text": "I bought a new iPhone, how do I get my pictures from the old Samsung?", "resolution": "Signed in with the same email on the new phone (T06)."}
+{"id": 1015, "text": "galti se photos delete ho gayi, wapas mil sakti hain kya?", "resolution": "Still in Trash, customer restored them (T08)."}
+{"id": 1016, "text": "The password reset mail never came", "resolution": "Mail was in the spam folder (A02)."}
+{"id": 1017, "text": "OTP nahi aa raha login karte time", "resolution": "Customer was abroad, SMS delayed. Used a backup code (A03)."}
+{"id": 1018, "text": "There is a login from Delhi in my account and it was not me", "resolution": "Signed out everywhere, password changed, two-step turned on (A05)."}
+{"id": 1019, "text": "Someone called me from Snapnest asking for OTP", "resolution": "Scam call. Told customer we never call, reported the number (O01)."}
+{"id": 1020, "text": "How can my wife and kids use the storage I am paying for?", "resolution": "Sent invite steps for the Family plan (O03)."}

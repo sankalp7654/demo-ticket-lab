@@ -1,0 +1,10 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.4          # pin the version, same idea as uv.lock
+    container_name: qdrant
+    ports:
+      - "6333:6333"                       # REST API + web dashboard
+      - "6334:6334"                       # gRPC (faster, used by the Python client if you ask)
+    volumes:
+      - ./qdrant_storage:/qdrant/storage  # vectors survive `docker compose down`
+    restart: unless-stopped
