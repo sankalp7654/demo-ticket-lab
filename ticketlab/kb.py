@@ -1,6 +1,5 @@
 """Load the knowledge base from data/: articles, past tickets and test questions."""
 import json
-import re
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -22,8 +21,7 @@ class Article:
 class PastTicket:
     id: int
     text: str
-    resolution: str
-    articles: list[str]       # the articles that solved it, e.g. ["B02"]
+    resolution: str           # ends with the article that solved it, e.g. "(B02)"
 
 
 @dataclass(frozen=True)
@@ -57,9 +55,8 @@ def _read_jsonl(path: Path) -> list[dict]:
 def load_past_tickets(path: Path = DATA_DIR / "past_tickets.jsonl") -> list[PastTicket]:
     tickets = []
     for row in _read_jsonl(path):
-        # "...refunded web charge (B02)." → ["B02"]. An explicit "article_id" field wins (exercise 5).
-        found = [row["article_id"]] if "article_id" in row else re.findall(r"\b[ABOT]\d{2}\b", row["resolution"])
-        tickets.append(PastTicket(row["id"], row["text"], row["resolution"], list(dict.fromkeys(found))))
+        extra = f" ({row['article_id']})" if "article_id" in row else ""      # exercise 5
+        tickets.append(PastTicket(row["id"], row["text"], row["resolution"] + extra))
     return tickets
 
 

@@ -19,6 +19,4 @@ On the old phone, open Snapnest and wait until it says "Backup complete". Do thi
 
 Install Snapnest and sign in with the same email or phone number. Your whole library appears in a few minutes, and you can switch between Android and iPhone.
 
-## Download everything to the phone
-
 Photos are shown from the cloud to save space. To keep copies on the phone, select an album and tap Save to device.

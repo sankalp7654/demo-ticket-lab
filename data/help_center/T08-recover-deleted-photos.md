@@ -15,8 +15,6 @@ Photos you delete go to the Trash first, so you can usually get them back.
 
 Open Library → Trash, select the photos and tap Restore. They return to the album they came from.
 
-## How long the Trash keeps photos
-
 Deleted photos stay in the Trash for 30 days on Free and 60 days on paid plans. After that they're removed for good and nobody, including our team, can bring them back.
 
 ## Someone else deleted them

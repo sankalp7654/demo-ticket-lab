@@ -3,7 +3,7 @@ import time
 
 from qdrant_client import models
 
-from ticketlab.chunking import chunk_all
+from ticketlab.chunking import chunk_article
 from ticketlab.embed import dense_model, embed_query, embed_texts
 from ticketlab.evaluate import evaluate
 from ticketlab.kb import load_articles, load_questions
@@ -17,7 +17,7 @@ MODELS = [
 
 if __name__ == "__main__":
     client = get_client()
-    chunks = chunk_all(load_articles())
+    chunks = [c for a in load_articles() for c in chunk_article(a)]
     questions = load_questions()
     hinglish = [q for q in questions if q.kind == "hinglish"]
 

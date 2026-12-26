@@ -12,7 +12,7 @@ QUERIES = [
 
 if __name__ == "__main__":
     targets = embed_texts(ENGLISH, MODEL)
-    print("similarity to:  " + "   ".join(f'"{e}"' for e in ENGLISH))
+    print(" " * 35 + "similarity to:  " + "   ".join(f'"{e}"' for e in ENGLISH))
     for q in QUERIES:
         v = embed_query(q, MODEL)
-        print("   ".join(f"{cosine(v, t):>6.2f}" for t in targets) + f"   {q}")
+        print(f"multilingual   {q:<38}" + "".join(f"{cosine(v, t):>7.2f}{'':<12}" for t in targets).rstrip())

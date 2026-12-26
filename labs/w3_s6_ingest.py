@@ -1,7 +1,7 @@
 """Section 6: put the help centre into Qdrant, then run the first semantic search. Run this first."""
 import time
 
-from ticketlab.chunking import chunk_all
+from ticketlab.chunking import chunk_article
 from ticketlab.kb import load_articles
 from ticketlab.logging_setup import setup_logging
 from ticketlab.search import search
@@ -11,7 +11,7 @@ if __name__ == "__main__":
     setup_logging()
     client = get_client()
     create_collection(client, recreate=True)               # start clean, so chunks we no longer make disappear
-    chunks = chunk_all(load_articles())
+    chunks = [c for a in load_articles() for c in chunk_article(a)]
     print(f"{len(chunks)} chunks from the help centre")
 
     started = time.perf_counter()

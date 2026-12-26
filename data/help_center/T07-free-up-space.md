@@ -19,6 +19,4 @@ Open Settings → Free up space. The app shows how many gigabytes you'll gain an
 
 Only photos that were backed up more than 30 days ago are removed from the phone. Favourites always stay on the device.
 
-## Careful with the gallery app
-
 Deleting a photo inside Snapnest deletes it everywhere. To remove it only from the phone, use Free up space.

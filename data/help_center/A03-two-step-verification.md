@@ -19,6 +19,4 @@ Open Settings → Security → Two-step verification and choose SMS or an authen
 
 Wait a minute, check your signal and tap Send again. SMS can be delayed when you are travelling abroad, so use a backup code or an authenticator app instead.
 
-## You've lost your phone
-
-Sign in with one of your backup codes. If you don't have any, contact support and we check your identity first.
+If you've lost your phone, sign in with one of your backup codes. If you don't have any, contact support and we check your identity first.

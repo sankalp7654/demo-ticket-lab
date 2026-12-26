@@ -17,7 +17,7 @@ If you buy a paid plan for the first time, you can get a full refund if you ask 
 
 ## Monthly plans
 
-After the first 7 days, monthly payments are not refunded. If you cancel, you keep the plan until the end of the month you paid for.
+After the first 7 days, monthly payments are not refunded. If you cancel, you keep the plan until the end of the month you paid for, and then move to Free.
 
 ## Yearly plans
 

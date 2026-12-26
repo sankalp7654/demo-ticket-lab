@@ -19,6 +19,4 @@ You must be 16 or older and studying full time at a recognised college or univer
 
 Open snapnest.in/students and verify with your college email address. If your college doesn't give you one, upload a photo of a valid student ID card. We check it within 2 working days.
 
-## Renewing it
-
 The discount lasts one year at a time. You can verify again each year, up to four times.

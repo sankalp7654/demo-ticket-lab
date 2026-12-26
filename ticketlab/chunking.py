@@ -79,7 +79,3 @@ def chunk_article(a: Article, max_chars: int = 700) -> list[Chunk]:
                 meta={"area": a.area, "platforms": a.platforms, "plans": a.plans, "updated": a.updated},
             ))
     return chunks
-
-
-def chunk_all(articles: list[Article], max_chars: int = 700) -> list[Chunk]:
-    return [c for a in articles for c in chunk_article(a, max_chars)]

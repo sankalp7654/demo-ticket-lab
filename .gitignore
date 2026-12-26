@@ -15,4 +15,3 @@ wheels/
 # Week 3: data and downloads, not code
 .models/
 qdrant_storage/
-.pytest_cache/

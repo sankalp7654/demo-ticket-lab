@@ -11,11 +11,9 @@ updated: 2026-09-05
 
 You can see every phone, tablet and browser that is signed in to your account.
 
-## See your devices
+## See and sign out devices
 
 Open Settings → Security → Devices. The list shows the device name, the city and when it was last used.
-
-## Sign out a device
 
 Tap a device and choose Sign out. Choose Sign out everywhere if you lost a phone or used a shared computer.
 

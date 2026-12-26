@@ -11,7 +11,6 @@ from .kb import PastTicket
 log = logging.getLogger("ticketlab.store")
 
 COLLECTION = "help_center"
-TICKETS = "past_tickets"
 
 
 def get_client(url: str = "http://localhost:6333") -> QdrantClient:
@@ -73,7 +72,7 @@ def ingest(client: QdrantClient, chunks: list[Chunk], name: str = COLLECTION, ba
     return count
 
 
-def ingest_tickets(client: QdrantClient, tickets: list[PastTicket], name: str = TICKETS) -> int:
+def ingest_tickets(client: QdrantClient, tickets: list[PastTicket], name: str = "past_tickets") -> int:
     """Past tickets are a different shape of data, so they get their own collection."""
     if client.collection_exists(name):
         client.delete_collection(name)
@@ -82,7 +81,7 @@ def ingest_tickets(client: QdrantClient, tickets: list[PastTicket], name: str = 
     vectors = embed_texts([t.text for t in tickets])        # embed the customer's words, not the resolution
     client.upsert(name, wait=True, points=[
         models.PointStruct(id=t.id, vector={"dense": v.tolist()},
-                           payload={"id": t.id, "text": t.text, "resolution": t.resolution, "articles": t.articles})
+                           payload={"id": t.id, "text": t.text, "resolution": t.resolution})
         for t, v in zip(tickets, vectors)
     ])
     count = client.count(name, exact=True).count

@@ -17,7 +17,7 @@ Download your photos and cancel any App Store or Google Play subscription first,
 
 ## How to delete
 
-Open Settings → Profile → Delete account, type your password and confirm. You then have 14 days to change your mind by signing in again.
+Open Settings → Profile → Delete account, type your password and confirm. To cancel the deletion, sign in again within 14 days.
 
 ## What we keep
 

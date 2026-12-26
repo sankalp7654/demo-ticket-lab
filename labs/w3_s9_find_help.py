@@ -6,9 +6,8 @@ from ticketlab.store import get_client, ingest_tickets
 
 if __name__ == "__main__":
     client = get_client()
-    print(f"{ingest_tickets(client, load_past_tickets())} past tickets loaded")
+    ingest_tickets(client, load_past_tickets())
 
-    print("\nWhy we need a threshold: nearest isn't always near")
     for q in ("do baar paise kat gaye", "photo upload nahi ho raha", "what's the weather"):
         print(f'"{q}"')
         for t in similar_tickets(client, q, limit=2, min_score=0.0):
@@ -20,9 +19,10 @@ if __name__ == "__main__":
     best = evaluate("find_help", lambda q: find_help(client, q).articles, questions)
     print(best)
     print("still missed:", [q for q, _, _ in best.misses] or "none")
+    print()
 
     for ticket in ("do baar paise kat gaye", "my CR3 photos are skipped", "SN-2210 again!!"):
-        print(f"\n🎫 {ticket}")
+        print(f"🎫 {ticket}")
         result = find_help(client, ticket)
         for t in result.similar:
             print(f"   seen before ({t.score:.2f}): #{t.id} → {t.resolution}")
